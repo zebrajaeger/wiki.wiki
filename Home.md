@@ -28,3 +28,5 @@ Other Lists
 #### Software
 
 * EasyEDA <https://easyeda.com/>
+* KiCad <http://www.kicad-pcb.org/>
+* Design Spark <http://www.kicad-pcb.org/>
