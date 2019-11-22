@@ -30,3 +30,81 @@ Other Lists
 * EasyEDA <https://easyeda.com/>
 * KiCad <http://www.kicad-pcb.org/>
 * Design Spark <http://www.kicad-pcb.org/>
+* gerbv
+
+## 3D
+
+### CAD
+
+* Autodesk Fusion <https://www.autodesk.de/products/fusion-360/overview>
+
+## Development
+
+### Software
+
+* IntelliJ
+* notepad++
+* meld (diff/merge)
+* Visual Studio Code
+  * PlatformIO
+    * Arduino
+    * ESP32
+    * ESP8266
+* Papercut (dummy Email-Server)
+
+### WEB
+
+* Adobe XD
+
+### Diagrams etc.
+
+* yED
+* DIA
+* Scribus
+* Libre Office
+* FreePlane
+* ArgoUML
+
+### Graphics
+
+* Gimp
+* Inkscape
+
+### Photo
+
+* Adobe DNG Converter
+* digiCamControl
+* digiKam
+* darktable
+* Affinity Photo (commercial)
+* exiftool
+
+#### Panorama
+
+* Krpano (commercial)
+* Hugin
+* Autopano (commercial)
+
+#### HDR
+
+* Picturenaut
+
+### Network
+
+* Angry IP scanner
+* Fiddler
+* WinSCP
+* Putty
+
+### Other Tools
+
+* CPU-Z
+* Greenshot
+  * GreenshotRedmine Plugin
+* Keepass
+* NAPS
+* cygwin
+* fcw
+* PDF24
+* 7-ZIP
+* processexplorer
