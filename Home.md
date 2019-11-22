@@ -7,16 +7,23 @@
 
 * JLPCB <https://jlcpcb.com/>
   * Less environmental friendly (Default with lead, shipping via aeroplane or delivery time is some weeks)
-  * High shipping costs (to Germany)
+  * Shipping (5x 100mm*50mm); DHL(2-3d) $19,36; DHL/Hongkong(6-8d) $15,85
 * Aisler <https://aisler.ne>
   * Smaller environment impact (distance, no transport via aeroplane, lead free)
   * Slower than JLPCB
+  * No shipping fee
 
 Maybe for future tests (random list)
 * OSH Parc <https://oshpark.com/>
 * PCBways <https://www.pcbway.com/>
+    * Shipping (5x 100mm*50mm); DHL(3-5d) 26$; PCBWaysExpress(6-8d) 12$
 * Aetzwerk <https://aetzwerk.de/>
 * ITEAD <https://www.itead.cc/>
+* PCPgogo <https://www.pcbgogo.com/>
+  * Shipping DHL 25$ (5x 100mm*50mm)
+
+Other Lists
+* <https://www.mikrocontroller.net/articles/Platinenhersteller>
 
 #### Software
 
