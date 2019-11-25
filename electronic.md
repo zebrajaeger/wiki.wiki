@@ -12,7 +12,7 @@
 
 | Type | U_DS (V) | U_GS_min (V) | RDS_on (mΩ) @ V | Package |
 | :--- | ---: | ---: | ---: | ---: |
-| [AO3400](http://www.aosmd.com/pdfs/datasheet/ao3400.pdf) | 20 | 2.5 | 52@2.5  / 28@10 | SOT23 |
+| [AO3400](http://www.aosmd.com/pdfs/datasheet/ao3400.pdf) | 30 | 2.5 | 52@2.5  / 28@10 | SOT23 |
 | [IRLML6344](https://www.infineon.com/dgdl/irlml6344pbf.pdf?fileId=5546d462533600a4015356689c44262c) | 30 | 2.5 | 37@2.5 / 29@4.5 | SOT23 |
 
 ### Memory
