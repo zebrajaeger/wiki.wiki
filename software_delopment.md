@@ -3,8 +3,23 @@
 # IDE
 
 * IntelliJ
-* notepad++
-* meld (diff/merge)
+  * Angular Component Folding
+  * Bash Support
+  * Batch Scripts Support
+  * CamelCase
+  * Codota
+  * CSV Plugin
+  * Handlebars/Mustache
+  * HotSwapAgent
+  * Key Promoter
+  * OpenCMS
+  * RainbowBrackets
+  * RegexpTester
+  * Scroll From Source
+  * TwigSupport
+  * UUID Generator
+* nNotepad++
+* Meld (diff/merge)
 * Visual Studio Code
   * PlatformIO
     * Arduino
@@ -17,6 +32,7 @@
 * Adobe XD
 
 Parts of the [Photo section](./photo.md)
+
 ### Diagrams etc.
 
 * yED
@@ -32,6 +48,8 @@ Parts of the [Photo section](./photo.md)
 * Fiddler
 * WinSCP
 * Putty
+* Filezilla client
+* Rebex Tiny SFTP Server
 
 ### Other Tools
 
