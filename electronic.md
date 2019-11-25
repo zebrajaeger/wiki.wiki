@@ -23,3 +23,9 @@
 | :--- | ---: | ---: | ---: | ---: |
 | [MB85RC16](https://www.fujitsu.com/uk/Images/MB85RC16.pdf) | I²C | 3.3 | 2048 x 8 | SOP8 |
 | [FM24C04](https://www.mouser.com/datasheet/2/343/FM24C04C_ds-17395.pdf) | I²C | 5 | 512 x 8 | SOP8 |
+
+### LED Driver
+
+| Type | Bus | U_cc (V) | Channels | Resolution | Package | Special |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| [PCA9685](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf) | I²C | 2.3-5.5 | 16 | 4096 | TSSOP28 | MOSFET Driver |
