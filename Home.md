@@ -5,6 +5,6 @@ This is a colletion of things I use or I want to remember
 
 * [PCB](./pcb)
 * [CAD](./cad)
-* [Software Devlopment](./software_delopment)
+* [Software Development](./software_delopment)
 * [Photo](./photo)
 * [Robotics](./robotics)
