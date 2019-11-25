@@ -26,6 +26,7 @@
     * Arduino
     * ESP32
     * ESP8266
+    * IntelliJ Keybindings
 
 ### WEB
 
