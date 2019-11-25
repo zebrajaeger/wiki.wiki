@@ -6,7 +6,7 @@
 
 | Type | U_out (V) | I_out_short (µA) | Package |
 | :--- | ---: | ---: | ---: |
-| [VOM1271T](http://www.vishay.com/docs/83469/vom1271t.pdf) ] | 8.4 | 15 | ? |
+| [VOM1271T](http://www.vishay.com/docs/83469/vom1271t.pdf) | 8.4 | 15 | ? |
 
 ### MOSFETs
 
