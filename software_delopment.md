@@ -2,6 +2,7 @@
 
 # IDE
 
+* Android Studio
 * IntelliJ
   * Angular Component Folding
   * Bash Support
@@ -18,14 +19,13 @@
   * Scroll From Source
   * TwigSupport
   * UUID Generator
-* nNotepad++
 * Meld (diff/merge)
+* Notepad++
 * Visual Studio Code
   * PlatformIO
     * Arduino
     * ESP32
     * ESP8266
-* Papercut (dummy Email-Server)
 
 ### WEB
 
@@ -35,31 +35,47 @@ Parts of the [Photo section](./photo.md)
 
 ### Diagrams etc.
 
-* yED
-* DIA
-* Scribus
-* Libre Office
-* FreePlane
 * ArgoUML
+* DIA
+* FreePlane
+* Libre Office
+* Scribus
+* yED
 
 ### Network
 
 * Angry IP scanner
+* FDM - Free Download Manager
 * Fiddler
-* WinSCP
-* Putty
 * Filezilla client
+* Papercut (dummy Email-Server)
+* Putty
 * Rebex Tiny SFTP Server
+* WinSCP
 
 ### Other Tools
 
+* 7-ZIP
+* Atlassian Sourcetree
 * CPU-Z
-* Greenshot
-  * GreenshotRedmine Plugin
-* Keepass
-* NAPS
 * cygwin
 * fcw
-* PDF24
-* 7-ZIP
+* Google Earth Pro
+* Greenshot
+  * GreenshotRedmine Plugin
+* NAPS
 * processexplorer
+* PDF24
+* Sourcetrail
+
+### Security
+
+* KeePass
+* VeraCrypt
+
+### Media
+
+* Audacity
+* Handbrake
+* Spotify* VLC
+* Virtual Clone Drive
