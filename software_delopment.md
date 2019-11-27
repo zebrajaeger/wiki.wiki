@@ -1,82 +1,83 @@
-## Software Development
+# Software Development
 
-# IDE
+## IDE
 
-* Android Studio
-* IntelliJ
-  * Angular Component Folding
-  * Bash Support
-  * Batch Scripts Support
-  * CamelCase
-  * Codota
-  * CSV Plugin
-  * Handlebars/Mustache
-  * HotSwapAgent
-  * Key Promoter
-  * OpenCMS
-  * RainbowBrackets
-  * RegexpTester
-  * Scroll From Source
-  * TwigSupport
-  * UUID Generator
-* Meld (diff/merge)
-* Notepad++
-* Visual Studio Code
-  * PlatformIO
-    * Arduino
-    * ESP32
-    * ESP8266
-    * IntelliJ Keybindings
+- Android Studio
+- IntelliJ
+  - Angular Component Folding
+  - Bash Support
+  - Batch Scripts Support
+  - CamelCase
+  - Codota
+  - CSV Plugin
+  - Handlebars/Mustache
+  - HotSwapAgent
+  - Key Promoter
+  - OpenCMS
+  - RainbowBrackets
+  - RegexpTester
+  - Scroll From Source
+  - TwigSupport
+  - UUID Generator
+- Meld (diff/merge)
+- Notepad++
+- Visual Studio Code
+  - PlatformIO
+    - Arduino
+    - ESP32
+    - ESP8266
+    - IntelliJ Keybindings
 
-### WEB
+## WEB
 
-* Adobe XD
+- Adobe XD
 
 Parts of the [Photo section](./photo.md)
 
-### Diagrams etc.
+## Diagrams etc
 
-* ArgoUML
-* DIA
-* FreePlane
-* Libre Office
-* Scribus
-* yED
+- ArgoUML
+- DIA
+- FreePlane
+- Libre Office
+- Scribus
+- yED
 
-### Network
+## Network
 
-* Angry IP scanner
-* FDM - Free Download Manager
-* Fiddler
-* Filezilla client
-* Papercut (dummy Email-Server)
-* Putty
-* Rebex Tiny SFTP Server
-* WinSCP
+- Angry IP scanner
+- FDM - Free Download Manager
+- Fiddler
+- Filezilla client
+- Papercut (dummy Email-Server)
+- Putty
+- Rebex Tiny SFTP Server
+- WinSCP
 
-### Other Tools
+## Other Tools
 
-* 7-ZIP
-* Atlassian Sourcetree
-* CPU-Z
-* cygwin
-* fcw
-* Google Earth Pro
-* Greenshot
-  * GreenshotRedmine Plugin
-* NAPS
-* processexplorer
-* PDF24
-* Sourcetrail
+- 7-ZIP
+- Atlassian Sourcetree
+- CPU-Z
+- cygwin
+- fcw
+- Google Earth Pro
+- Greenshot
+  - GreenshotRedmine Plugin
+- NAPS
+- processexplorer
+- PDF24
+- Sourcetrail
 
-### Security
+## Security
 
-* KeePass
-* VeraCrypt
+- KeePass
+- VeraCrypt
 
-### Media
+## Media
 
-* Audacity
-* Handbrake
-* Spotify* VLC
-* Virtual Clone Drive
+- Audacity
+- Handbrake
+- Spotify
+- VLC
+- Virtual Clone Drive

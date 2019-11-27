@@ -1,36 +1,36 @@
-## Photo
+# Photo
 
-### Editing
+## Editing
 
-* Gimp: <https://www.gimp.org/>
-* Affinity Photo (commercial but no abo): <https://affinity.serif.com/de/photo/>
+- Gimp: <https://www.gimp.org/>
+- Affinity Photo (commercial but no abo): <https://affinity.serif.com/de/photo/>
 
-### Converter
+## Converter
 
-* Adobe DNG Converter: <https://helpx.adobe.com/de/photoshop/using/adobe-dng-converter.html>
+- Adobe DNG Converter: <https://helpx.adobe.com/de/photoshop/using/adobe-dng-converter.html>
 
-### Metadata
+## Metadata
 
-* exiftool
+- exiftool
 
-### Management/Workflow
+## Management/Workflow
 
-* digiKam
-* darktable
+- digiKam
+- darktable
 
-### Cam Control (Canon)
+## Cam Control (Canon)
 
-* digiCamControl: <https://sourceforge.net/projects/digicamcontrol/>
-* gPhoto2 <http://www.gphoto.org/>
-* DSLR Remote Pro (commercial, expensive) <https://www.breezesys.com/>
+- digiCamControl: <https://sourceforge.net/projects/digicamcontrol/>
+- gPhoto2 <http://www.gphoto.org/>
+- DSLR Remote Pro (commercial, expensive) <https://www.breezesys.com/>
 
-### Panorama
+## Panorama
 
-* Krpano (commercial)
-* Hugin
-* Autopano (commercial)
+- Krpano (commercial)
+- Hugin
+- Autopano (commercial)
 
-### HDR
+## HDR
 
-* Luminance HDR <http://qtpfsgui.sourceforge.net/>
-* Picturenaut: <http://www.hdrlabs.com/news/index.php>
+- Luminance HDR <http://qtpfsgui.sourceforge.net/>
+- Picturenaut: <http://www.hdrlabs.com/news/index.php>
