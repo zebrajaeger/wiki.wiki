@@ -68,6 +68,7 @@ Parts of the [Photo section](./photo.md)
 - processexplorer
 - PDF24
 - Sourcetrail
+- [SharpKeys](https://github.com/randyrants/sharpkeys) 
 
 ## Security
 
