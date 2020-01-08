@@ -12,3 +12,5 @@ This is a collection of things I use or I want to remember
 - [Photo](./photo)
 - [Robotics](./robotics)
 - [Software Development](./software_delopment)
+  - [js/npm](./js)
+  - [gulp](./gulp)
