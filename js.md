@@ -13,6 +13,11 @@
 - [command-line-usage](https://www.npmjs.com/package/command-line-usage)
 - [commander](https://www.npmjs.com/package/commander)
 
+### Image manipulation
+
+- [jimp](https://www.npmjs.com/package/jimp) An image processing library written entirely in JavaScript (i.e. zero external or native dependencies)
+- [exif](https://gist.github.com/kindlychung/1a43cf1564cc6c2a68eecc18df7ffbc9) No npm package
+
 ### Network
 
 - [express](https://www.npmjs.com/package/express) Http-Server
@@ -42,6 +47,7 @@
 - [rimraf](https://www.npmjs.com/package/rimraf) "rm -rf" if possible use 'del'
 
 ### Utils
+- [chalk](https://www.npmjs.com/package/chalk) chalk – Terminal string styling.
 - [deepmerge](https://www.npmjs.com/package/deepmerge) A library for deep (recursive) merging of Javascript objects
 - [loadash](https://www.npmjs.com/package/lodash) Lists/Collections utils
 - [uuid](https://www.npmjs.com/package/uuid)
