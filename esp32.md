@@ -31,16 +31,17 @@
 
 Some pins have a special function so the device may not boot.
 
-|Name|Pin|Hint|
+|Name|Pin WROOM32|Hint|
 |-|-|-|
 |GPIO0 / !PGM|25|Pull UP + switch to GND to enable flashing via serial Port|
+|GPIO2 | 24 |Must be either left unconnected/floating, or driven Low, in order to enter the serial bootloader. In normal boot mode (GPIO0 high), GPIO2 is ignored.|
 |GPIO12 / TDI|14|__NO__ pull-up, otherwise the device cannot boot. As alternative, set FUSE (see section below) |
 
 ## FUSEs
 
 The most important things to know about fuses ist:
 
-- GPIO12 controls the voltage of the SPI Flash. 
+- GPIO12 controls the voltage of the SPI Flash.
   - If true, the flash-voltage is 1.8V instead 3.3V and the device cannot boot.
   - see the GPIO12(MTDI) section here: <https://github.com/espressif/esptool/wiki/ESP32-Boot-Mode-Selection>  
   - Other option is to change the fuse 'XPD_SDIO_FORCE'. Search for 'VDD_SDIO ' here: <https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/system/efuse.html>
